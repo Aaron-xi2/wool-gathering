@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T21:41:49.667193+08:00",
+  "generated_at": "2026-12-08T23:53:40.400591+08:00",
   "today": "2026-12-08",
-  "repository": "jiuyuan233/wool-gathering",
-  "total": 157,
+  "repository": "Aaron-xi2/wool-gathering",
+  "total": 159,
   "by_category": {
     "ai": {
       "total": 46,
@@ -17,8 +17,8 @@
       "ended": 0
     },
     "drive": {
-      "total": 13,
-      "active": 13,
+      "total": 14,
+      "active": 14,
       "upcoming": 0,
       "ended": 0
     },
@@ -47,8 +47,8 @@
       "ended": 0
     },
     "game-discount": {
-      "total": 14,
-      "active": 14,
+      "total": 15,
+      "active": 15,
       "upcoming": 0,
       "ended": 0
     }
