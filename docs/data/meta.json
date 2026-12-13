@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T07:25:02.071314+08:00",
+  "generated_at": "2026-12-13T17:09:38.873220+08:00",
   "today": "2026-12-13",
   "repository": "Aaron-xi2/wool-gathering",
-  "total": 152,
+  "total": 155,
   "by_category": {
     "ai": {
       "total": 45,
@@ -17,8 +17,8 @@
       "ended": 0
     },
     "drive": {
-      "total": 9,
-      "active": 9,
+      "total": 12,
+      "active": 12,
       "upcoming": 0,
       "ended": 0
     },
