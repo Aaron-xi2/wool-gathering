@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -577,6 +577,196 @@
     ],
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "rustyfiles-10-508f3d0cde",
+    "title": "Rustyfiles - 速度吊打系统自带的开源文件管理器！飞快不卡顿、提升10倍+",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/rustyfiles.html",
+    "claim_url": "https://www.iplaysoft.com/rustyfiles.html",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "windows-macos-wsm-mac-065ffbbea1",
+    "title": "Windows 直接跑 macOS 软件！开源免费 WSM 子系统 (不用买 Mac / 不折腾黑苹果)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/wsm.html",
+    "claim_url": "https://www.iplaysoft.com/wsm.html",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "utm-mac-f038e048c8",
+    "title": "还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/getutm-app/",
+    "claim_url": "https://www.appinn.com/getutm-app/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "docker-container-1-8-0-5c0ddb2783",
+    "title": "苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/apple-container-1-8-0/",
+    "claim_url": "https://www.appinn.com/apple-container-1-8-0/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "13-openwrt-9-8-ffa8d4369a",
+    "title": "潜伏 13 年：开源路由器系统 OpenWrt 曝出 9.8 分严重漏洞，无需密码即可控制路由器，请尽快升级",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/",
+    "claim_url": "https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "rayfish-tailscale-easytier-39c39a8bbb",
+    "title": "无中心服务器的开源组网工具 Rayfish，挑战 Tailscale、EasyTier",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/rayfish/",
+    "claim_url": "https://www.appinn.com/rayfish/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "100mbps-7c4a103385",
+    "title": "「大家都在用清华、中科大源」：重庆邮电大学开源镜像站面临停摆，出口带宽已被限制至 100Mbps",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/cqupt-mirror-shutdown-crisis/",
+    "claim_url": "https://www.appinn.com/cqupt-mirror-shutdown-crisis/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "aria2-motrix-2-7-1-ai-8e0bacf141",
+    "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/motrix-2-7-1/",
+    "claim_url": "https://www.appinn.com/motrix-2-7-1/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "immich-v4-github-122k-4c3cb84fa3",
+    "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/immich/",
+    "claim_url": "https://www.appinn.com/immich/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "5-215847372d",
+    "title": "开源输入法的大爆发与稳定性（5款输入法对比）",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/open-source-ime-boom-and-stability/",
+    "claim_url": "https://www.appinn.com/open-source-ime-boom-and-stability/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
     "status": "active"
   }
 ]
