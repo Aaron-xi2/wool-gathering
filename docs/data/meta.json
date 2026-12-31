@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T23:49:21.148498+08:00",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T02:16:28.666424+08:00",
+  "today": "2027-01-01",
   "repository": "Aaron-xi2/wool-gathering",
-  "total": 172,
+  "total": 139,
   "by_category": {
     "ai": {
-      "total": 51,
-      "active": 51,
+      "total": 40,
+      "active": 40,
       "upcoming": 0,
       "ended": 0
     },
@@ -23,8 +23,8 @@
       "ended": 0
     },
     "games": {
-      "total": 46,
-      "active": 46,
+      "total": 24,
+      "active": 24,
       "upcoming": 0,
       "ended": 0
     },
